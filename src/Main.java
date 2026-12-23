@@ -24,3 +24,31 @@ public class Main {
         summer.add(shared);
         summer.add(trunks);
         summer.add(dreaming);
+
+        winter.playAll();
+        summer.playAll();
+        winter.playAll();
+        shared.like();
+        shared.like();
+        trunks.like();
+
+        System.out.println();
+        winter.printReport();
+        summer.printReport();
+        System.out.println("Same object: " + (winter.get(1) == summer.get(0)));
+        System.out.println("зима - Кроме нас: " + winter.get(1).getPlays());
+        System.out.println("лето - Кроме нас: " + summer.get(0).getPlays());
+
+        System.out.println();
+        System.out.println("Moved up: " + winter.moveUp(1));
+        System.out.println("Most played: " + winter.mostPlayed());
+        System.out.println("Removed from зима: " + winter.remove(0));
+        winter.printReport();
+        System.out.println("Still in лето: " + summer.get(0));
+
+        Song[] copy = summer.getSongs();
+        copy[0] = null;
+        System.out.println("Copy: " + copy[0]);
+        System.out.println("Original: " + summer.get(0));
+    }
+}
