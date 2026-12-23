@@ -4,6 +4,10 @@ out/
 !**/src/test/**/out/
 .kotlin
 
+out/
+.idea/
+*.iml
+*.class
 ### Eclipse ###
 .apt_generated
 .classpath
